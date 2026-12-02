@@ -48,8 +48,6 @@ Goal: **build AI products used by millions**, not just impressive READMEs.
 | Project | What it is | Status |
 |---|---|---|
 | 🧠 **Edith** | Personal AI productivity agent | 🔨 In Progress |
-| 🏥 **MediAI OS** | Multi-agent healthcare platform | 🔨 In Progress | 
-
 <br/>
 
 ---
