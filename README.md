@@ -22,7 +22,7 @@
 class RohitSharma:
     def __init__(self):
         self.name        = "Rohit Sharma"
-        self.role        = "AI Engineer · Full Stack Developer"
+        self.role        = "AI Engineer · Full Stack Developer "
         self.education   = "B.Tech Computer Science @ JIET, India"
         self.location    = "Jodhpur, India 🇮🇳"
         self.building    = ["Edith", "MediAI OS", "AutoFixNow"]
